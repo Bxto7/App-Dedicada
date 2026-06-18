@@ -1,0 +1,19 @@
+📸 CARPETA DE FOTOS — "Para Melissa"
+=====================================
+
+Pon aquí las 4 fotos de la galería. Nómbralas EXACTAMENTE así:
+
+  foto1   →  marco "nosotros"
+  foto2   →  marco "tu sonrisa"
+  foto3   →  marco "una aventura"
+  foto4   →  marco "Cajamarca"
+
+La extensión puede ser .jpg, .jpeg, .png o .webp
+(ejemplos válidos: foto1.jpg, foto2.png, foto3.jpeg, foto4.webp)
+
+La página las detecta sola al abrirse: si encuentra el archivo,
+lo muestra en su marco; si no, deja el espacio para subir o
+arrastrar una foto desde el navegador.
+
+Consejo: fotos horizontales o cuadradas se ven mejor.
+La ruta final queda así:  fotos/foto1.jpg

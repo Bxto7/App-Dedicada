@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_playwright_playwright__browser_resize",
+      "mcp__plugin_playwright_playwright__browser_close",
+      "Bash(rm -f gal.jpeg home.jpeg menu.jpeg menu2.jpeg)",
+      "Bash(rm -rf .playwright-mcp)",
+      "Bash(pkill -f \"http.server\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080/index.html)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
